@@ -1,0 +1,8 @@
+numpy
+sounddevice
+keyboard
+requests
+colorama
+gTTS
+webrtcvad
+faster-whisper
